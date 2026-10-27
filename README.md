@@ -2,7 +2,7 @@
 
 I'm Margulan, software engineer from Kazakhstan 🇰🇿
 
-Currently working at inDrive on mobile infrastructure, including self-hosted Mac mini runners, CI/CD, build system, distributed cache system, release management and automation, metrics. Occasionally on agents and LLMs. Previously on Swift and iOS.
+Currently working at inDrive on mobile infrastructure, including self-hosted Mac mini runners, CI/CD, build system, distributed cache system, release management and automation, CI metrics. Occasionally doing some work on agents and LLMs, previously Swift and iOS engineer
 
 Some of ongoing works:
 - [oingift.com](https://oingift.com) - personalized and customizable 2D game for your loved ones
