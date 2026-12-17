@@ -1,12 +1,12 @@
-### Hey there!
+### Sälem!
 
 I'm Margulan, software engineer from Kazakhstan 🇰🇿
 
-Currently working at inDrive on mobile infrastructure, including self-hosted Mac mini runners, CI/CD, build system, distributed cache system, release management and automation, CI metrics. Occasionally doing some work on agents and LLMs, previously Swift and iOS engineer
+Currently working at inDrive on mobile and platform infrastructure. Occasionally doing some work on agents and LLMs, previously Swift and iOS software engineer.
 
-Some of ongoing works:
-- [oingift.com](https://oingift.com) - personalized and customizable 2D game for your loved ones
-- [leverage](https://enumcase.com/leverage/) - helping businesses of any size to find more leverage, more savings and returns with software and AI audit
+Some of personal ongoing works:
+- [oingift.com](https://oingift.com) - personalized and customizable game gift for your loved ones
+- [leverage](https://enumcase.com/leverage/) - helping businesses to scale faster
 - getit - discipline tracker, soon on App Store
 
 Focusing on:
